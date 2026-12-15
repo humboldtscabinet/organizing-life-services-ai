@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-15T06:49:20.229962+00:00",
+  "site_url": "https://organizinglifeservices.com/",
+  "ga4_property_id": "396184354",
+  "gsc": {
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-12",
+    "rows_fetched": 1025,
+    "total_clicks": 7,
+    "total_impressions": 1833
+  },
+  "ga4": {
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-14",
+    "metrics": {
+      "sessions": 456,
+      "totalUsers": 411,
+      "screenPageViews": 584
+    }
+  }
+}
